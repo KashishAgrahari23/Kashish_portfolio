@@ -91,7 +91,8 @@ const Navbar = () => {
           {/* Right cluster */}
           <div className="flex items-center gap-2">
             <a
-              href={profile.resumeUrl}
+              href="/KashishAgrahari_Resume.pdf"
+              download="KashishAgrahari_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="hidden md:inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-full bg-gradient-to-r from-fuchsia-500 to-purple-600 text-white hover:opacity-90 transition-opacity"
@@ -158,7 +159,8 @@ const Navbar = () => {
                 </a>
               ))}
               <a
-                href={profile.resumeUrl}
+                href="/KashishAgrahari_Resume.pdf"
+                download="KashishAgrahari_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-2 inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-medium rounded-xl bg-gradient-to-r from-fuchsia-500 to-purple-600 text-white"
