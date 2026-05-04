@@ -6,7 +6,7 @@ export const profile = {
   email: "kashishagrahari23@gmail.com",
   phone: "8707299171",
   location: "Lucknow , Up ,India",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: "/KashishAgrahari_Resume.pdf",
   socials: {
     github: "https://github.com/KashishAgrahari23",
     linkedin: "https://www.linkedin.com/in/kashish-agrahari-0149862a8/",
